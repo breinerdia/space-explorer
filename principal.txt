@@ -1,3 +1,8 @@
 Bienvenido al Simulador del Espacio
 Planeta 1: Marte (El planeta rojo)
+<<<<<<< HEAD
 Planeta 1: Júpiter (El gigante gaseoso)
+=======
+Planeta 1: Marte (El planeta rojo)
+Planeta 1: Marte (El planeta rojo)
+>>>>>>> feature-planetas

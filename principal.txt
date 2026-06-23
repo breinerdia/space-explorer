@@ -1,3 +1,9 @@
 Bienvenido al Simulador del Espacio
 Planeta 1: Júpiter (El gigante gaseoso)
 Planeta 2: Marte (El planeta rojo)
+Planeta 3: Tierra (Nuestro hogar azul)
+Planeta 4: Mercurio (El más cercano al Sol)
+Planeta 5: Venus (El más caliente y brillante)
+Planeta 6: Saturno (El de los anillos asombrosos)
+Planeta 7: Urano (El gigante de hielo inclinado)
+Planeta 8: Neptuno (El planeta más lejano y ventoso)
